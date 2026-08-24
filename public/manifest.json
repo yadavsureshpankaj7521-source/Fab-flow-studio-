@@ -1,0 +1,48 @@
+{
+  "short_name": "FabFlow",
+  "name": "FabFlow - Machine Automation & Workflow Hub",
+  "description": "Workshop automation, offline workflows, and machine safety interlock for Laser, CNC, UV, and Vinyl machines.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090d16",
+  "theme_color": "#f59e0b",
+  "categories": ["productivity", "utilities", "business"],
+  "shortcuts": [
+    {
+      "name": "Safety Guard",
+      "short_name": "Safety",
+      "description": "Access emergency optical safety guard & alarm",
+      "url": "/?tab=safety",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Wi-Fi & Machines",
+      "short_name": "Wi-Fi",
+      "description": "Connect & control workshop machines",
+      "url": "/?tab=wifi_link",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+    }
+  ]
+}

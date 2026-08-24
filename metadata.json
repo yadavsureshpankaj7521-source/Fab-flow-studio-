@@ -1,0 +1,6 @@
+{
+  "name": "FabFlow - Machine Automation & Workflow Hub",
+  "description": "All-in-one automation workflow and maintenance scheduler for CNC routers, Laser cutters, Vinyl plotters, and UV/DTF printers. Features 24-hour shift intensity thermal guards, CSV audit exports, and 30-day usage analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
